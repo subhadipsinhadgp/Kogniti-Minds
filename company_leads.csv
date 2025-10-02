@@ -1,0 +1,7 @@
+Name,Email,Company
+John Doe,john.doe@example.com,ABC Corp
+Jane Smith,jane.smith@example.com,XYZ Inc
+John Doe,john.doe@example.com,ABC Corp
+Peter Jones,invalid-email,PQR Ltd
+Alice Brown,alice.brown@example.com,LMN Co
+Bob White,,Acme Inc
